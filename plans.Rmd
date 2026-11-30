@@ -137,4 +137,20 @@ output:
 
 `r  shiny::icon("desktop")` <a href="reg_BCM_lab.pdf" title=> Практикум 7</a> 
 
+## Занятие 12
+ 
+Тема: модели с порядковым откликом
+
+`r  shiny::icon("scroll")` <a href="reg_lecture_ORM.pdf" title=> Презентация с лекции</a> 
+
+`r  shiny::icon("scroll")` <a href="reg_seminar8.pdf" title=>Семинарский лист 8</a>
+
+`r  shiny::icon("desktop")` <a href="reg_lab7_2026.ipynb" title=>Практикум 7</a> 
+
+`r  shiny::icon("desktop")` <a href="lab_logit.dta" title=>lab_logit.dta</a> 
+
+
+
+
+
 
