@@ -12,4 +12,5 @@ title: "Важные даты"
 | 18.11.2026 | Бонусное ДЗ 1 | `r shiny::icon("scroll")` <a href="reg_bonus1.pdf" title="">Условие бонусного ДЗ1</a> |
 | 07.12.2026 | Бонусное ДЗ 2 | `r shiny::icon("scroll")` <a href="reg_binarychoice_lab.pdf" title=> Условие бонусного ДЗ2</a> 
 | 15.12.2026 | ДЗ 3 (сдаваемое)      | `r shiny::icon("scroll")` <a href="reg_hw3.pdf" title="">Условие ДЗ 3</a> |
+| 15.12.2026 | Проверочная работа 2  | `r shiny::icon("scroll")` <a href="reg_test2_demo_2026.pdf" title="">Демо-версия</a> |
 
